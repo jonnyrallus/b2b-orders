@@ -1,0 +1,1 @@
+# B2B Orders – Vercel Native\n\nDeploy steps:\n1) Push σε GitHub\n2) Vercel → New Project\n3) Build Command: `npm run build`, Output Directory: (κενό), Framework: Next.js\n
